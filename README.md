@@ -32,6 +32,8 @@ He is always curious and interested in technology and love.
 ## 🛸 书影音最近体验
 
 <!-- douban starts -->
+- [想看悲惨世界](https://movie.douban.com/subject/36778103/) 2026-12-06
+- [看过至尊马蒂](https://movie.douban.com/subject/36691620/) 2026-12-06
 - [看过生化危机：爆发夜](https://movie.douban.com/subject/37068446/) 2026-11-27
 - [想读情有可原](https://book.douban.com/subject/37938905/) 2026-11-26
 - [看过八仙！](https://movie.douban.com/subject/36882191/) 2026-11-23
@@ -40,8 +42,6 @@ He is always curious and interested in technology and love.
 - [玩过黑神话：悟空 Black Myth: Wukong](http://www.douban.com/game/35184766/) 2026-11-16
 - [看过出走的决心](https://movie.douban.com/subject/36587974/) 2026-11-16
 - [看过空枪](https://movie.douban.com/subject/37508847/) 2026-11-07
-- [看过杯雪·一战成名](https://movie.douban.com/subject/37516455/) 2026-11-01
-- [看过东京少女](https://movie.douban.com/subject/2330733/) 2026-10-04
 <!-- douban ends -->
 
 
