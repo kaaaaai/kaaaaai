@@ -32,6 +32,7 @@ He is always curious and interested in technology and love.
 ## 🛸 书影音最近体验
 
 <!-- douban starts -->
+- [看过以他人之名](https://movie.douban.com/subject/37854570/) 2026-12-19
 - [读过世俗时代](https://book.douban.com/subject/26718544/) 2026-12-16
 - [想看峡湾](https://movie.douban.com/subject/37168181/) 2026-12-16
 - [看过无间道2](https://movie.douban.com/subject/1307106/) 2026-12-13
@@ -41,7 +42,6 @@ He is always curious and interested in technology and love.
 - [想读情有可原](https://book.douban.com/subject/37938905/) 2026-11-26
 - [看过八仙！](https://movie.douban.com/subject/36882191/) 2026-11-23
 - [看过可能的爱](https://movie.douban.com/subject/36847425/) 2026-11-22
-- [想看约定的梦幻岛](https://movie.douban.com/subject/30206430/) 2026-11-20
 <!-- douban ends -->
 
 
