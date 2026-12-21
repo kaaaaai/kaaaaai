@@ -32,6 +32,9 @@ He is always curious and interested in technology and love.
 ## 🛸 书影音最近体验
 
 <!-- douban starts -->
+- [看过洛奇](https://movie.douban.com/subject/1295742/) 2026-12-20
+- [看过我演洛奇](https://movie.douban.com/subject/36885904/) 2026-12-20
+- [读过多余的话](https://book.douban.com/subject/4160794/) 2026-12-20
 - [看过以他人之名](https://movie.douban.com/subject/37854570/) 2026-12-19
 - [读过世俗时代](https://book.douban.com/subject/26718544/) 2026-12-16
 - [想看峡湾](https://movie.douban.com/subject/37168181/) 2026-12-16
@@ -39,9 +42,6 @@ He is always curious and interested in technology and love.
 - [想看悲惨世界](https://movie.douban.com/subject/36778103/) 2026-12-06
 - [看过至尊马蒂](https://movie.douban.com/subject/36691620/) 2026-12-06
 - [看过生化危机：爆发夜](https://movie.douban.com/subject/37068446/) 2026-11-27
-- [想读情有可原](https://book.douban.com/subject/37938905/) 2026-11-26
-- [看过八仙！](https://movie.douban.com/subject/36882191/) 2026-11-23
-- [看过可能的爱](https://movie.douban.com/subject/36847425/) 2026-11-22
 <!-- douban ends -->
 
 
