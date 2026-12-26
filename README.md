@@ -32,16 +32,16 @@ He is always curious and interested in technology and love.
 ## 🛸 书影音最近体验
 
 <!-- douban starts -->
-- [看过洛奇](https://movie.douban.com/subject/1295742/) 2026-12-20
-- [看过我演洛奇](https://movie.douban.com/subject/36885904/) 2026-12-20
-- [读过多余的话](https://book.douban.com/subject/4160794/) 2026-12-20
-- [看过以他人之名](https://movie.douban.com/subject/37854570/) 2026-12-19
-- [读过世俗时代](https://book.douban.com/subject/26718544/) 2026-12-16
-- [想看峡湾](https://movie.douban.com/subject/37168181/) 2026-12-16
-- [看过无间道2](https://movie.douban.com/subject/1307106/) 2026-12-13
-- [想看悲惨世界](https://movie.douban.com/subject/36778103/) 2026-12-06
-- [看过至尊马蒂](https://movie.douban.com/subject/36691620/) 2026-12-06
-- [看过生化危机：爆发夜](https://movie.douban.com/subject/37068446/) 2026-11-27
+- [看过完美的日子](https://movie.douban.com/subject/35902857/) 2026-12-26
+- [想看黄金神威](https://movie.douban.com/subject/27102516/) 2026-12-26
+- [想看异兽魔都](https://movie.douban.com/subject/30377019/) 2026-12-26
+- [想看附带伤亡](https://movie.douban.com/subject/38617828/) 2026-12-26
+- [想看寻找艾米丽](https://movie.douban.com/subject/36912404/) 2026-12-26
+- [想看普通的孩子](https://movie.douban.com/subject/36942731/) 2026-12-26
+- [想看永恒站](https://movie.douban.com/subject/36707354/) 2026-12-26
+- [想看诗人](https://movie.douban.com/subject/36207047/) 2026-12-26
+- [想看扯淡电影史](https://movie.douban.com/subject/38422419/) 2026-12-26
+- [想看库比蒂诺 第一季](https://movie.douban.com/subject/37017952/) 2026-12-26
 <!-- douban ends -->
 
 
