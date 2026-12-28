@@ -32,16 +32,16 @@ He is always curious and interested in technology and love.
 ## 🛸 书影音最近体验
 
 <!-- douban starts -->
+- [想读浅草小子](https://book.douban.com/subject/4208765/) 2026-12-26
+- [想读虚伪的真心话](https://book.douban.com/subject/26898387/) 2026-12-26
+- [看过永恒站](https://movie.douban.com/subject/36707354/) 2026-12-26
 - [看过完美的日子](https://movie.douban.com/subject/35902857/) 2026-12-26
 - [想看黄金神威](https://movie.douban.com/subject/27102516/) 2026-12-26
 - [想看异兽魔都](https://movie.douban.com/subject/30377019/) 2026-12-26
 - [想看附带伤亡](https://movie.douban.com/subject/38617828/) 2026-12-26
 - [想看寻找艾米丽](https://movie.douban.com/subject/36912404/) 2026-12-26
 - [想看普通的孩子](https://movie.douban.com/subject/36942731/) 2026-12-26
-- [想看永恒站](https://movie.douban.com/subject/36707354/) 2026-12-26
 - [想看诗人](https://movie.douban.com/subject/36207047/) 2026-12-26
-- [想看扯淡电影史](https://movie.douban.com/subject/38422419/) 2026-12-26
-- [想看库比蒂诺 第一季](https://movie.douban.com/subject/37017952/) 2026-12-26
 <!-- douban ends -->
 
 
